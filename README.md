@@ -58,23 +58,9 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
----
-
-### 🚀 Featured Projects
-
-| Project | Tech Stack | Description |
-| :--- | :--- | :--- |
-| **Recomendador de Videojuegos** | `Python` `Flet` | Plataforma de recomendación de videojuegos (Proyecto Personal). |
-| **[Parking System](https://github.com/NickoValenz/EVA4_Valenzuela_Perez/tree/main/estacionamiento)** | `Django` `MySQL` | Sistema CRUD para reserva de estacionamientos en tiempo real. |
-| **[Firefox Support](https://github.com/NickoValenz/login-nico-react)** | `React` `Firebase` | Sistema de gestión de tickets de soporte. |
-| **[Timbre IoT](https://github.com/Dedliiih/timbre-app)** | `Kotlin` `Arduino` | App móvil para control de timbre inteligente vía Bluetooth. |
-
----
-
 ### ⚡ About Me
 
 - 🌎 I speak **Spanish (Native)** and **English (C1 Advanced)**.
-- 🐧 I'm a **Linux** power user and **Hardware** geek.
 - 📋 I organize my life and code using **Kanban** methodologies.
 - 🎓 **Computer Science Engineer** (Ingeniero en Informática) from INACAP.
 
